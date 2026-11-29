@@ -1,8 +1,8 @@
-version: 0.402.0
+version: 0.403.0
 files:
-  - url: https://github.com/financial-empire/finans-imparatorlugu-surumler/releases/download/v0.402.0/FinansImparatorlugu-0.402.0-x64.exe
-    sha512: jY9Z5IfTFqkKZuBp9XwtVLCnXrUmS+1xq2TU1ndUYlhfd4IbqVBMvKv7NRxFxHbCqs7PXtkr3xhmoHnLTfaSOA==
-    size: 103199935
-path: https://github.com/financial-empire/finans-imparatorlugu-surumler/releases/download/v0.402.0/FinansImparatorlugu-0.402.0-x64.exe
-sha512: jY9Z5IfTFqkKZuBp9XwtVLCnXrUmS+1xq2TU1ndUYlhfd4IbqVBMvKv7NRxFxHbCqs7PXtkr3xhmoHnLTfaSOA==
-releaseDate: '2026-11-29T02:40:06.430Z'
+  - url: https://github.com/financial-empire/finans-imparatorlugu-surumler/releases/download/v0.403.0/FinansImparatorlugu-0.403.0-x64.exe
+    sha512: 9RDGIzv01UExI9lPVLQU3VMjCwlejyy1sGn6G9eSQlx7DVFAgz+gBevP9+gWc/3xezJM9mgWblo7bsmbXl/1zw==
+    size: 103201347
+path: https://github.com/financial-empire/finans-imparatorlugu-surumler/releases/download/v0.403.0/FinansImparatorlugu-0.403.0-x64.exe
+sha512: 9RDGIzv01UExI9lPVLQU3VMjCwlejyy1sGn6G9eSQlx7DVFAgz+gBevP9+gWc/3xezJM9mgWblo7bsmbXl/1zw==
+releaseDate: '2026-11-29T03:40:10.565Z'
